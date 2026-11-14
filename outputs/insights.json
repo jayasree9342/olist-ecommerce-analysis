@@ -1,0 +1,21 @@
+{
+  "late_delivery": {
+    "late_pct_of_orders": 8.0,
+    "late_pct_of_1_2_star_reviews": 33.8,
+    "avg_review_on_time": 4.29,
+    "avg_review_late": 2.57,
+    "bad_review_rate_on_time_pct": 9.2,
+    "bad_review_rate_late_pct": 54.1,
+    "avg_review_now": 4.16,
+    "avg_review_if_all_on_time": 4.29
+  },
+  "seller_concentration": {
+    "active_sellers": 2970,
+    "sellers_for_80pct_revenue": 533,
+    "pct_of_sellers_for_80pct_revenue": 17.9
+  },
+  "retention": {
+    "avg_month_1_retention_pct": 0.48,
+    "repeat_within_6_months_pct": 1.76
+  }
+}
