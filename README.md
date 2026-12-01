@@ -5,8 +5,20 @@ An end-to-end data analyst project: **data cleaning → SQL analysis → Python 
 **Business question:** *What is hurting customer satisfaction, and where should the business act first?*
 
 ![dashboard](outputs/charts/delay_vs_review.png)
+## Power BI dashboard
 
----
+![Power BI dashboard](powerbi/dashboard.png)
+
+Built in Power BI Desktop (`powerbi/olist_dashboard.pbix`, PDF export in the same folder):
+
+- **Power Query:** typed columns, added a `delivery_bucket` column (M language)
+- **Data model:** star schema – `Dates` → `orders` → `order_items`, with a DAX date table marked as the date table
+- **DAX measures:** Delivered Orders, Revenue, Avg Order Value, Late %, Avg Review, Avg Delivery Days (using `CALCULATE` and `DIVIDE`)
+- **Visuals:** KPI cards, monthly revenue, review score by delivery timing, late % by state, top 10 categories (Top N filter), payment mix
+- **Interactivity:** state, category and date-range slicers; conditional formatting highlights problem areas in red
+- Every number was cross-checked against the SQL results
+
+
 
 ## Key findings
 
